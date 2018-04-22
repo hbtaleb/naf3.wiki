@@ -4,3 +4,4 @@
 *  يُسمح للزّوار بتصفح جميع الإعلانات والتواصل مع صاحب المنفعة مباشرة للحصول عليها
 *  للمستخدم الصلاحية في الكشف عن اعلاناته والحذف  في حال تم تسليمها للشخص المستفيد
 
+![logo](https://github.com/hbtaleb/naf3/blob/master/www/res/icon/android/drawable-hdpi-icon.png)
